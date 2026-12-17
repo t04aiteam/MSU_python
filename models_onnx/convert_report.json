@@ -1,0 +1,170 @@
+{
+ "enhancement": {
+  "onnx_MB": 1.4,
+  "shape": [
+   1,
+   256,
+   320,
+   1
+  ],
+  "max_abs_diff": 1.6629695892333984e-05,
+  "mean_abs_diff": 5.639369078380696e-07,
+  "ref_absmax": 0.9998908042907715,
+  "onnx_ops": [
+   "Add",
+   "BatchNormalization",
+   "Cast",
+   "Concat",
+   "Conv",
+   "ConvTranspose",
+   "Div",
+   "Gather",
+   "LeakyRelu",
+   "Max",
+   "Mul",
+   "Neg",
+   "Pad",
+   "ReduceMean",
+   "ReduceProd",
+   "ReduceSumSquare",
+   "Relu",
+   "Reshape",
+   "Shape",
+   "Slice",
+   "Split",
+   "Squeeze",
+   "Sub",
+   "Tanh",
+   "Unsqueeze"
+  ]
+ },
+ "minu_latent": {
+  "onnx_MB": 22.1,
+  "shape": [
+   1,
+   256,
+   320,
+   12
+  ],
+  "max_abs_diff": 2.514570951461792e-07,
+  "mean_abs_diff": 5.91232673929909e-10,
+  "ref_absmax": 0.07004966586828232,
+  "onnx_ops": [
+   "Add",
+   "Cast",
+   "Concat",
+   "Conv",
+   "ConvTranspose",
+   "Div",
+   "Gather",
+   "LeakyRelu",
+   "Max",
+   "Mul",
+   "Neg",
+   "Pad",
+   "Relu",
+   "Reshape",
+   "Shape",
+   "Slice",
+   "Split",
+   "Squeeze",
+   "Sub",
+   "Tanh",
+   "Transpose",
+   "Unsqueeze"
+  ]
+ },
+ "minu": {
+  "onnx_MB": 22.1,
+  "shape": [
+   1,
+   256,
+   320,
+   12
+  ],
+  "max_abs_diff": 3.958120942115784e-09,
+  "mean_abs_diff": 9.414691248821327e-13,
+  "ref_absmax": 0.004402386024594307,
+  "onnx_ops": [
+   "Add",
+   "Cast",
+   "Concat",
+   "Conv",
+   "ConvTranspose",
+   "Div",
+   "Gather",
+   "LeakyRelu",
+   "Max",
+   "Mul",
+   "Neg",
+   "Pad",
+   "Relu",
+   "Reshape",
+   "Shape",
+   "Slice",
+   "Split",
+   "Squeeze",
+   "Sub",
+   "Tanh",
+   "Transpose",
+   "Unsqueeze"
+  ]
+ },
+ "des_patch2": {
+  "onnx_MB": 6.6,
+  "shape": [
+   2,
+   64
+  ],
+  "max_abs_diff": 2.5890767574310303e-07,
+  "mean_abs_diff": 7.894050213508308e-08,
+  "ref_absmax": 0.17465662956237793,
+  "onnx_ops": [
+   "Add",
+   "AveragePool",
+   "Conv",
+   "MatMul",
+   "Relu",
+   "Reshape",
+   "Squeeze"
+  ]
+ },
+ "des_patch8": {
+  "onnx_MB": 6.6,
+  "shape": [
+   2,
+   64
+  ],
+  "max_abs_diff": 2.2351741790771484e-07,
+  "mean_abs_diff": 7.587004802189767e-08,
+  "ref_absmax": 0.20797209441661835,
+  "onnx_ops": [
+   "Add",
+   "AveragePool",
+   "Conv",
+   "MatMul",
+   "Relu",
+   "Reshape",
+   "Squeeze"
+  ]
+ },
+ "des_patch11": {
+  "onnx_MB": 6.6,
+  "shape": [
+   2,
+   64
+  ],
+  "max_abs_diff": 2.7008354663848877e-07,
+  "mean_abs_diff": 6.137179298093542e-08,
+  "ref_absmax": 0.1744173914194107,
+  "onnx_ops": [
+   "Add",
+   "AveragePool",
+   "Conv",
+   "MatMul",
+   "Relu",
+   "Reshape",
+   "Squeeze"
+  ]
+ }
+}

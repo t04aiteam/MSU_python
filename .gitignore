@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+matching/match
+ket_qua_mau/
+_cwd/
